@@ -9,3 +9,4 @@ dist/
 .env
 badday-report.html
 badday-report.json
+launch_plan.json

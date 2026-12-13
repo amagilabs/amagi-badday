@@ -11,7 +11,7 @@ pipx install amagi-badday
 amagi-badday --install-browser   # one time: downloads the Chromium build Playwright uses
 ```
 
-Python 3.9 or newer. The only dependency is Playwright.
+Python 3.10 or newer. The only dependency is Playwright.
 
 ## Usage
 
@@ -47,6 +47,7 @@ For each page it does this:
 | `pageerror` | An uncaught JavaScript error or unhandled promise rejection |
 | `console-error` | A `console.error` call. The browser's own "Failed to load resource" lines are ignored, since every injected failure produces one |
 | `overflow` | The page scrolls sideways in a state where the baseline did not (the usual result of long names) |
+| `load-error` | The page could not be loaded or read (navigation failed or timed out). It is the only flag raised for that state, and the detail is the first line of the browser's error |
 
 Errors and overflow that already happen in the baseline are not repeated in the scenario cells.
 

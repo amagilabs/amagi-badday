@@ -29,7 +29,7 @@ Exit codes: `0` no flags, `1` flags found, `2` usage or runtime error.
 ## Reading the result
 
 - The terminal lists one `FLAG` line per problem: path, scenario, flag kind, detail.
-- Flag kinds: `blank`, `spinner`, `pageerror`, `console-error`, `overflow`.
+- Flag kinds: `blank`, `spinner`, `pageerror`, `console-error`, `overflow`, `load-error` (the page could not be loaded or read; it is the only flag for that state).
 - Open the HTML contact sheet (default `badday-report.html`) to see the screenshots. Report what you saw, not just the flags. A page with no flag can still show a poor state, such as an empty table with no message.
 - `--json` gives the same flags plus the recorded API calls per page, which is the quickest way to find which endpoint to guard.
 

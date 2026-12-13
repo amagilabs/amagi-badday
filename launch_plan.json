@@ -1,9 +1,0 @@
-{
-  "branch": "master",
-  "description": "Break your running web app's API responses (empty, 500, slow, expired session, long names), screenshot every page into one HTML contact sheet, and flag blank pages, endless spinners and JS errors.",
-  "full_name": "amagilabs/amagi-badday",
-  "repo": "amagi-badday",
-  "status": "draft: not validated, not launched. Launcher fills commands, head_sha and slot after validator PASS and approval.",
-  "topics": ["playwright", "testing", "frontend", "empty-state", "error-states", "screenshots", "react", "nextjs", "qa"],
-  "version": "0.1.0"
-}
