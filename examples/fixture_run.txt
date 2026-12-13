@@ -1,0 +1,14 @@
+amagi-badday: 3 page(s) x 6 states = 18 screenshots, 7 flagged
+
+FLAG  /fragile           empty    spinner       still visible after the wait: div#spin.spinner (class); p (text "Loading customers")
+FLAG  /fragile           empty    pageerror     Cannot read properties of undefined (reading 'name')
+FLAG  /fragile           500      spinner       still visible after the wait: div#spin.spinner (class); p (text "Loading customers")
+FLAG  /fragile           500      pageerror     Cannot read properties of undefined (reading '0')
+FLAG  /fragile           401      spinner       still visible after the wait: div#spin.spinner (class); p (text "Loading customers")
+FLAG  /fragile           401      pageerror     Cannot read properties of undefined (reading '0')
+FLAG  /fragile           long     overflow      page scrolls sideways (content 2241px wide in a 1280px window)
+FLAG  /blank             empty    blank         page shows 0 characters of text and no images or controls
+FLAG  /blank             500      blank         page shows 0 characters of text and no images or controls
+FLAG  /blank             401      blank         page shows 0 characters of text and no images or controls
+
+Contact sheet: badday-report.html

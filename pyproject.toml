@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amagi-badday"
+version = "0.1.0"
+description = "Load every page of your running web app, break its API responses (empty, 500, slow, expired session, long names), and get one HTML contact sheet of screenshots with blank pages, endless spinners and JS errors flagged."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "AmagiLabs (Amagisolutionsgroup, Inc.)", email = "dev@amagisolutionsgroup.com" }]
+requires-python = ">=3.9"
+dependencies = ["playwright>=1.40"]
+keywords = ["playwright", "testing", "frontend", "empty-state", "error-states", "screenshots", "react", "nextjs", "qa", "claude-code"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/amagilabs/amagi-badday"
+
+[project.scripts]
+amagi-badday = "amagi_badday.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
