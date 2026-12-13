@@ -2,7 +2,7 @@
 
 Break your running web app's API responses one at a time, screenshot every page in each broken state, and get one HTML contact sheet with blank pages, endless spinners and uncaught errors flagged. For developers shipping React, Next.js and other JavaScript frontends who have only ever seen the happy path.
 
-![demo](assets/demo.gif)
+![demo](https://raw.githubusercontent.com/amagilabs/amagi-badday/master/assets/demo.gif)
 
 ## Install
 
@@ -73,7 +73,7 @@ Contact sheet: badday-report.html
 
 "7 flagged" counts screenshots with at least one flag; the list shows each flag. The contact sheet from that run (every screenshot is embedded, so the HTML file is a single file you can attach to a pull request or send to a teammate):
 
-![contact sheet](assets/contact_sheet.png)
+![contact sheet](https://raw.githubusercontent.com/amagilabs/amagi-badday/master/assets/contact_sheet.png)
 
 Exit codes: `0` no flags, `1` flags found, `2` usage or runtime error (bad arguments, Chromium missing, no page could be loaded). That makes it usable as a CI step.
 
@@ -104,7 +104,6 @@ A star helps other people find it.
 
 - [amagilabs](https://github.com/amagilabs): other small open source dev tools from the same lab.
 - [amagi-hookguard](https://github.com/amagilabs/amagi-hookguard): Claude Code hooks that block destructive shell commands, force pushes and `.env` reads.
-- [amagi-exposed](https://github.com/amagilabs/amagi-exposed): finds local LLM servers on your machine or LAN that answer without a password.
 - [amagi-docleak](https://github.com/amagilabs/amagi-docleak): checks a file you are about to send for tracked changes, metadata and badly redacted text.
 
 ## License
